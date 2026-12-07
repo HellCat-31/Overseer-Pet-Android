@@ -1,9 +1,6 @@
 # Overseer Pet for Android ΦωΦ
 
-![Platform](https://shields.io)
-![Language](https://shields.io)
-![Network](https://shields.io)
-![Size](https://shields.io)
+**Platform:** Android 8.0+  •  **Engine:** Native Java  •  **Network:** 100% Offline  •  **APK Size:** ~4.5 MB
 
 A lightweight, procedural **Rain World Overseer** desktop pet that lives on top of your Android screen, crawls along your app windows and keyboard, exchanges glyphs with its flock, and projects custom holograms.
 

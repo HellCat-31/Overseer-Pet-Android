@@ -1,1 +1,50 @@
-# Overseer-Pet-Android
+# Overseer Pet for Android ΦωΦ
+
+![Platform](https://shields.io)
+![Language](https://shields.io)
+![Network](https://shields.io)
+![Size](https://shields.io)
+
+A lightweight, procedural **Rain World Overseer** desktop pet that lives on top of your Android screen, crawls along your app windows and keyboard, exchanges glyphs with its flock, and projects custom holograms.
+
+---
+
+### 📥 Download
+
+(🌒ω🌘) **[Download Latest Release (APK)](https://github.com)**
+
+*(Note: Since this app is distributed outside Google Play, Play Protect may ask you to confirm installation the first time—tap **"Install anyway"**).*
+
+---
+
+### ✨ Features
+
+* **Multi-Spawn & AI Directives:** Spawn a flock of **1 to 4 unique Overseers** with randomized palettes, stem lengths, and tentacle counts. Switch their behavior directives (*Explorer, Neutral, Skittish*) from the config drawer, and watch them link up via energy channels to exchange ancient glyphs. *(Psst... there is also a hidden overdrive mode tucked inside the swarm dial 👁️)*
+* **Living Iterator Control Deck:** Features an articulated 3-petal projector probe that wanders along the bay perimeter—or tucks away to reveal the living red memory conflux inside if you tap to distract it.
+* **Interactive OLED Touch Pad:** Linked to the inductive mode rail on the right, switching between three workspaces:
+  * **Standby:** Live diagnostics for Overlay & Accessibility permissions.
+  * **Palette Studio:** Classic Iterator color presets (*LTTM, FP, SRS, NSH, SOS, UI, CW*) with an active rotation pool.
+  * **Optic Calibrator:** Real-time *Monochrome, Contrast, Bloom,* and *Scan Noise* filters—long-press to "bake" custom images into your hologram buffer with CRT scanlines.
+* **Smart Screen Navigation:** Detects floating windows, split-screens, and your keyboard completely offline, zipping across empty gaps as high-speed sparks.
+* **100% Offline & Ultra-Lightweight (~4.5 MB):** Written in pure native Java (`Canvas` + `WindowManager` + `AccessibilityService`) with **zero Internet permissions** in the manifest.
+
+---
+
+### ⚙️ Setup Guide (Android 13+)
+
+Because this is a sideloaded APK, modern Android versions restrict Accessibility permissions by default:
+
+1. Install the APK.
+2. Open your phone's **Settings → Apps → Overseer Pet (App Info)**.
+3. Scroll down to **Advanced settings** and enable **"Allow restricted settings"** *(on some devices, tap the top-right `⋮` menu first)*.
+4. Open the app and grant **Display over other apps** and **Accessibility Service** on the Standby screen until the status turns green.
+   > *Tip for MIUI / HyperOS users: If the service shows `WARNING // RE-TOGGLE` after updating an APK over an older version, simply toggle the Accessibility service Off and back On.*
+
+---
+
+### 🗺️ Roadmap to v1.0
+
+- [ ] **Interactive Control Deck:** Letting Overseers perch on and scan buttons and rail sparks inside the app's own UI.
+- [ ] **Music Reactivity:** Reactive behaviors and album-art hologram syncing while listening to music.
+- [ ] **Material You & Haptics:** Wallpaper accent color matching and tactile vibration feedback for switches and dials.
+- [ ] **Custom Palette Editor:** Create and save custom Overseer color schemes alongside Iterator presets.

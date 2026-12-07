@@ -8,7 +8,7 @@ A lightweight, procedural **Rain World Overseer** desktop pet that lives on top 
 
 ### 📥 Download
 
-(🌒ω🌘) **[Download Latest Release (APK)](https://github.com)**
+(🌒ω🌘) **[Download Latest Release (APK)](https://github.com/HellCat-31/Overseer-Pet-Android/releases)**
 
 *(Note: Since this app is distributed outside Google Play, Play Protect may ask you to confirm installation the first time—tap **"Install anyway"**).*
 

@@ -48,3 +48,11 @@ Because this is a sideloaded APK, modern Android versions restrict Accessibility
 - [ ] **Music Reactivity:** Reactive behaviors and album-art hologram syncing while listening to music.
 - [ ] **Material You & Haptics:** Wallpaper accent color matching and tactile vibration feedback for switches and dials.
 - [ ] **Custom Palette Editor:** Create and save custom Overseer color schemes alongside Iterator presets.
+
+### ⚖️ Disclaimer & Credits
+
+* **Fan-Made Project:** *Overseer Pet for Android* is an unofficial, non-commercial fan project created out of love for *Rain World*. It is completely free, contains no ads or monetization, and is not affiliated with, endorsed, or sponsored by **Videocult** or **Akupara Games**.
+* **Intellectual Property:** *Rain World*, Overseers, Iterators, and all related concepts and lore are the intellectual property of **Videocult** and **Akupara Games**.
+* **User Content & Privacy:** Custom images loaded from your device are processed locally for personal hologram projection and are never uploaded anywhere. Users are responsible for the content they choose to display.
+* **Distribution:** This software is provided *"as is"*, without warranty of any kind. The compiled APK is free for personal use; source code is currently closed (*All Rights Reserved*).
+* 

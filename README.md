@@ -30,12 +30,20 @@ A lightweight, procedural **Rain World Overseer** desktop pet that lives on top 
 
 ---
 
-### 🧭 Quick Controls / Cheat Sheet
+<details>
+<summary><b>🧭 Quick Controls / Cheat Sheet (Tap to expand)</b></summary>
+<br>
 
-| Optic Calibrator & Gestures | Swarm Dial & Mode Rail | Auxiliary Sub-Panel |
-| :---: | :---: | :---: |
-| <img src="https://github.com/user-attachments/assets/e5ff5268-e7df-4f4f-bf8c-7482fc50fc1e" width="240" /> | <img src="https://github.com/user-attachments/assets/cab18169-dfa8-467b-a28d-411959deee19" width="240" /> | <img src="https://github.com/user-attachments/assets/28a626e9-3490-4b4b-9796-dc4557964b00" width="240" /> |
-| *Tap screen, swipe filters & hold to save* | *Switch workspace modes & flock size* | *Hologram quota, debug grid & AI directives* |
+**1. Optic Calibrator & Gestures** *(Tap screen, swipe filters & hold to save)*
+<img src=https://github.com/user-attachments/assets/e5ff5268-e7df-4f4f-bf8c-7482fc50fc1e" width="320" />
+
+**2. Swarm Dial & Mode Rail** *(Switch workspace modes & flock size)*
+<img src="https://github.com/user-attachments/assets/cab18169-dfa8-467b-a28d-411959deee19" width="320" />
+
+**3. Auxiliary Sub-Panel** *(Hologram quota, debug grid & AI directives)*
+<img src="https://github.com/user-attachments/assets/28a626e9-3490-4b4b-9796-dc4557964b00" width="320" />
+
+</details>
 
 ---
 

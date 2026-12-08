@@ -3,7 +3,7 @@
 ![Platform](https://shields.io/badge/Android-3DDC84?logo=android&logoColor=9D8EC7)
 ![Language](https://shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=323846)
 ![Network](https://shields.io/badge/Offline-007EC6?logoColor=323846)
-![Version](shields.io/github/v/release/HellCat-31/Overseer-Pet-Android?label=v&logoColor=9D8EC7)
+![Version](https://shields.io/github/v/release/HellCat-31/Overseer-Pet-Android?label=v&logoColor=9D8EC7)
 
 A lightweight, procedural **Rain World Overseer** desktop pet that lives on top of your Android screen, crawls along your app windows and keyboard, exchanges glyphs with its flock, and projects custom holograms.
 

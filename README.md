@@ -1,7 +1,7 @@
 # Overseer Pet for Android ΦωΦ
 
 ![Platform](https://shields.io/badge/Android-3DDC84?logo=android&logoColor=white)
-![Language](https://shields.io/Java-ED8B00?logo=openjdk&logoColor=white)
+![Language](https://shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
 ![Network](https://shields.io/badge/Offline-007EC6)
 ![Size](https://shields.io/badge/APK-~4.5_MB-brightgreen)
 

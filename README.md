@@ -1,4 +1,4 @@
-# Overseer Pet for Android ΦωΦ
+a# Overseer Pet for Android ΦωΦ
 
 ![Platform](https://shields.io/badge/Android-252A34?logo=android&logoColor=9D8EC7)
 ![Language](https://shields.io/badge/Java-252A34?logo=openjdk&logoColor=9D8EC7)
@@ -72,4 +72,4 @@ Because this is a sideloaded APK, modern Android versions restrict Accessibility
 * **Intellectual Property:** *Rain World*, Overseers, Iterators, and all related concepts and lore are the intellectual property of **Videocult** and **Akupara Games**.
 * **User Content & Privacy:** Custom images loaded from your device are processed locally for personal hologram projection and are never uploaded anywhere. Users are responsible for the content they choose to display.
 * **Distribution:** This software is provided *"as is"*, without warranty of any kind. The compiled APK is free for personal use; source code is currently closed (*All Rights Reserved*).
-* 
+* **[It's harmless](https://www.virustotal.com/gui/file/eef2f32dcd16679974c5486bec0d16716c1672308f51fb4f8433384fd1252e50/detailsw)**

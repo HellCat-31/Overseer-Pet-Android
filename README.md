@@ -35,7 +35,7 @@ A lightweight, procedural **Rain World Overseer** desktop pet that lives on top 
 <br>
 
 **1. Optic Calibrator & Gestures** *(Tap screen, swipe filters & hold to save)*
-<img src=https://github.com/user-attachments/assets/e5ff5268-e7df-4f4f-bf8c-7482fc50fc1e" width="320" />
+<img src="https://github.com/user-attachments/assets/e5ff5268-e7df-4f4f-bf8c-7482fc50fc1e" width="320" />
 
 **2. Swarm Dial & Mode Rail** *(Switch workspace modes & flock size)*
 <img src="https://github.com/user-attachments/assets/cab18169-dfa8-467b-a28d-411959deee19" width="320" />

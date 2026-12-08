@@ -1,4 +1,4 @@
-a# Overseer Pet for Android ΦωΦ
+# Overseer Pet for Android ΦωΦ
 
 ![Platform](https://shields.io/badge/Android-252A34?logo=android&logoColor=9D8EC7)
 ![Language](https://shields.io/badge/Java-252A34?logo=openjdk&logoColor=9D8EC7)

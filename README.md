@@ -10,7 +10,7 @@ A lightweight, procedural **Rain World Overseer** desktop pet that lives on top 
 ---
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/f9f86f27-50f5-467c-a131-798f33d12f9a" width="100%" alt="Screenrecorder-Overseer-demo" />
+  <img src="https://github.com/user-attachments/assets/f9f86f27-50f5-467c-a131-798f33d12f9a" width="100%" alt="Screenrecorder-Overseer-demo"/>
 </p>
 
 ---
@@ -32,7 +32,7 @@ A lightweight, procedural **Rain World Overseer** desktop pet that lives on top 
   * **Palette Studio:** Classic Iterator color presets (*LTTM, FP, SRS, NSH, SOS, UI, CW*) with an active rotation pool.
   * **Optic Calibrator:** Real-time *Monochrome, Contrast, Bloom,* and *Scan Noise* filters—long-press to "bake" custom images into your hologram buffer with CRT scanlines.
 * **Smart Screen Navigation:** Detects floating windows, split-screens, and your keyboard completely offline, zipping across empty gaps as high-speed sparks.
-* **100% Offline & Ultra-Lightweight (~4.5 MB):** Written in pure native Java (`Canvas` + `WindowManager` + `AccessibilityService`) with **zero Internet permissions** in the manifest.
+* **100% Offline & Ultra-Lightweight (~4.5 MB):** Written in pure native Java (`Canvas` + `WindowManager` + `AccessibilityService`) with **zero Internet permissions** in the manifest, optimized procedural math, and a **`HQ / LITE` glow toggle** to save battery or keep your flock running smoothly while gaming.
 
 ---
 

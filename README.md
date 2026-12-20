@@ -9,6 +9,12 @@ A lightweight, procedural **Rain World Overseer** desktop pet that lives on top 
 
 ---
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/f9f86f27-50f5-467c-a131-798f33d12f9a" width="100%" alt="Screenrecorder-Overseer-demo" />
+</p>
+
+---
+
 ### 📥 Download
 
 (🌒ω🌘) **[Download Latest Release (APK)](https://github.com/HellCat-31/Overseer-Pet-Android/releases/latest)**

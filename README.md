@@ -25,14 +25,16 @@ A lightweight, procedural **Rain World Overseer** desktop pet that lives on top 
 
 ### ✨ Features
 
-* **Multi-Spawn & AI Directives:** Spawn a flock of **1 to 4 unique Overseers** with randomized palettes, stem lengths, and tentacle counts. Switch their behavior directives (*Explorer, Neutral, Skittish*) from the config drawer, and watch them link up via energy channels to exchange ancient glyphs. *(Psst... there is also a hidden overdrive mode tucked inside the swarm dial 👁️)*
+* **Multi-Spawn, Unit Scale & AI Directives:** Spawn a flock of **1 to 4 unique Overseers** with randomized palettes, stem lengths, and tentacle counts. Adjust their **Unit Scale (50%–160%)**, switch behavior directives (*Explorer, Neutral, Skittish*), and watch them link up to exchange ancient glyphs or project pentagonal blade pointers. *(Psst... there is also a hidden overdrive mode tucked inside the swarm dial 👁️)*
+* **Reactive Core Explosions:** Tap an Overseer to detonate its core—the shockwave startles nearby units before the curious swarm gathers around to inspect the bouncing debris.
 * **Living Iterator Control Deck:** Features an articulated 3-petal projector probe that wanders along the bay perimeter—or tucks away to reveal the living red memory conflux inside if you tap to distract it.
 * **Interactive OLED Touch Pad:** Linked to the inductive mode rail on the right, switching between three workspaces:
   * **Standby:** Live diagnostics for Overlay & Accessibility permissions.
   * **Palette Studio:** Classic Iterator color presets (*LTTM, FP, SRS, NSH, SOS, UI, CW*) with an active rotation pool.
   * **Optic Calibrator:** Real-time *Monochrome, Contrast, Bloom,* and *Scan Noise* filters—long-press to "bake" custom images into your hologram buffer with CRT scanlines.
 * **Smart Screen Navigation:** Detects floating windows, split-screens, and your keyboard completely offline, zipping across empty gaps as high-speed sparks.
-* **100% Offline & Ultra-Lightweight (~4.5 MB):** Written in pure native Java (`Canvas` + `WindowManager` + `AccessibilityService`) with **zero Internet permissions** in the manifest, optimized procedural math, and a **`HQ / LITE` glow toggle** to save battery or keep your flock running smoothly while gaming.
+* **100% Offline & Ultra-Lightweight (~2.3 MB):** Written in pure native Java (`Canvas` + `WindowManager` + `AccessibilityService`) with **zero Internet permissions** in the manifest, optimized procedural math, and a **`HQ / LITE` glow toggle** to save battery or keep your flock running smoothly while gaming.
+
 
 ---
 
@@ -67,7 +69,7 @@ Because this is a sideloaded APK, modern Android versions restrict Accessibility
 
 ### 🗺️ Roadmap to v1.0
 
-- [ ] **Interactive Control Deck:** Letting Overseers perch on and scan buttons and rail sparks inside the app's own UI.
+- [x] **Interactive Control Deck:** Letting Overseers perch on and scan buttons and rail sparks inside the app's own UI.
 - [ ] **Music Reactivity:** Reactive behaviors and album-art hologram syncing while listening to music.
 - [ ] **Material You & Haptics:** Wallpaper accent color matching and tactile vibration feedback for switches and dials.
 - [ ] **Custom Palette Editor:** Create and save custom Overseer color schemes alongside Iterator presets.
@@ -78,4 +80,4 @@ Because this is a sideloaded APK, modern Android versions restrict Accessibility
 * **Intellectual Property:** *Rain World*, Overseers, Iterators, and all related concepts and lore are the intellectual property of **Videocult** and **Akupara Games**.
 * **User Content & Privacy:** Custom images loaded from your device are processed locally for personal hologram projection and are never uploaded anywhere. Users are responsible for the content they choose to display.
 * **Distribution:** This software is provided *"as is"*, without warranty of any kind. The compiled APK is free for personal use; source code is currently closed (*All Rights Reserved*).
-* **[It's harmless](https://www.virustotal.com/gui/file/eef2f32dcd16679974c5486bec0d16716c1672308f51fb4f8433384fd1252e50/detailsw)**
+* **[It's harmless](https://www.virustotal.com/gui/file/2bd15a2aa5767b50ecfb00d9d4bd8114daad8431d87246564c8e3db3fa9db141/details)**

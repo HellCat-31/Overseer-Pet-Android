@@ -10,8 +10,20 @@ A lightweight, procedural **Rain World Overseer** desktop pet that lives on top 
 ---
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/f9f86f27-50f5-467c-a131-798f33d12f9a" width="100%" alt="Screenrecorder-Overseer-demo"/>
+  <img src="https://github.com/user-attachments/assets/551bc1d2-17a7-4a74-980d-efae883e17e8" width="480" alt="Overseer climbing a media player window, projecting a hologram, and dispersing" />
 </p>
+
+<table>
+  <tr>
+    <td width="180" valign="top">
+      <img src="https://github.com/user-attachments/assets/18d406ef-9f98-4dd6-bd31-a4c4a1fe9ab6" width="160" alt="Two Overseers exchanging glyphs along a keyboard edge" />
+    </td>
+    <td valign="middle">
+      <strong>Glyph Contact &amp; Anchor Context</strong><br />
+      Seamless loop on a keyboard edge: two Overseers align, trade glyphs, and hold a brief link before resetting.
+    </td>
+  </tr>
+</table>
 
 ---
 
